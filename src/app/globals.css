@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --ecorce-cream: #e2d1bf;
+  --ecorce-ink: #2b1416;
+  --ecorce-oxblood: #6e1a1e;
+  --ecorce-red: #b3261e;
+  --ecorce-gold: #c9a04e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ecorce-cream);
+  color: var(--ecorce-ink);
+  height: auto;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ecorce-cream);
+  color: var(--ecorce-ink);
+  font-family: "Manrope", system-ui, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display-serif {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+.font-display-condensed {
+  font-family: "Barlow Condensed", Impact, sans-serif;
+}
+
+.font-ui {
+  font-family: "Manrope", system-ui, sans-serif;
+}
+
+.paper-grain {
+  background-image: radial-gradient(
+      rgba(43, 20, 22, 0.032) 1px,
+      transparent 0
+    ),
+    radial-gradient(rgba(110, 26, 30, 0.022) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+@keyframes leafShadowSway {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate3d(14px, -10px, 0) rotate(2.2deg) scale(1.02);
+  }
+}
+
+.leaf-shadow-sway {
+  animation: leafShadowSway 9s ease-in-out infinite;
+}
+
+.leaf-shadow-sway-slow {
+  animation: leafShadowSway 13s ease-in-out infinite reverse;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: spinSlow 46s linear infinite;
+}
+
+.spin-slow-reverse {
+  animation: spinSlow 54s linear infinite reverse;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #eee4da;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(110, 26, 30, 0.25);
+  border-radius: 9999px;
+}
